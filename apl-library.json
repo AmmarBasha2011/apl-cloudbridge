@@ -1,0 +1,20 @@
+{
+  "name": "cloudbridge",
+  "package": "cloudbridge",
+  "version": "1.0.0",
+  "title": "مكتبة cloudbridge — مكتبة cloudbridge للغة APL للغة APL",
+  "description": "مكتبة cloudbridge للغة APL. كلمات عربية للغة APL تلف حزمة cloudbridge.",
+  "entry": "cloudbridge_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cloudbridge"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cloudbridge"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cloudbridge"
+}
